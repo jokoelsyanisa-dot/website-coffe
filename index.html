@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>website coffe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* ===== COVER AWAL ===== */
+#cover{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  background:url(c1.jpg) center/cover no-repeat;
+  color:white
+  text-align:center;
+}
+#cover::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.35);
+}
+.cover-isi{
+  position:relative;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:60px 25px 50px;
+}
+.atas{
+  letter-spacing:3px;
+  font-size:18px;
+}
+.nama{
+  font-family:'Great Vibes',cursive;
+  font-size:58px;
+  font-weight:normal;
+  margin-top:5px;
+}
+.tamu{
+  font-family:'Great Vibes',cursive;
+  font-size:42px;
+  font-weight:normal;
+  margin:5px 0 15px;
+}
+.hormat{
+  font-size:15px;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+#cover button{
+  background:#b8a48c;
+  color:white;
+  border:none;
+  padding:14px 35px;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* ===== ISI UNDANGAN ===== */
+.isi{
+  text-align:center;
+  padding:80px 25px;
+  background:#fffaf5;
+  min-height:100vh;
+}
+.isi h2{
+  font-family:'Great Vibes',cursive;
+  font-size:48px;
+  font-weight:normal;
+  color:#b8a48c;
+  margin:15px 0;
+}
+.isi p{
+  line-height:1.8;
+  color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<!-- COVER -->
+<div id="cover">
+  <div class="cover-isi">
+    <div>
+      <p class="atas">Godd Cofee</p>
+      <h1 class="nama">Brighter Days.</h1>
+    </div>
+
+    <div>
+      <p>Kenikmatan</p>
+      <h2 class="tamu">Secangkir Kopi</h2>
+      <p class="hormat">kesempurnaan cita rasa kopi sejati</p>
+      <button onclick="DaftarMenu()">✉ Daftar Menu</button>
+    </div>
+  </div>
+</div>
+
+<!-- ISI WEB -->
+<div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="c8.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+
+  <div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="c7.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+<div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="cangkir.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+<div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="cangkir2.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+<div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="cangkir4.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+<div class="isi">
+  <p>kopi yang melegenda</p>
+  <h2>Capucino coffe</h2>
+  <img src="cangkir6.jpg" class="foto-manten">
+  <p>
+    
+  <p><b>Kemewahan Kopi Dengan Rasa Nikmat </b></p>
+   <p>Dengan Harga Yang Terjangkau</p>
+</div>
+
+
+
+<script>
+function DaftarMenu(){
+  document.getElementById('cover').style.display='none';
+}
+</script>
+
+</body>
+</html>
